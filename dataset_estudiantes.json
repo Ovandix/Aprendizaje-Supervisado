@@ -1,0 +1,80 @@
+[
+    {
+        "horas_estudio": 2,
+        "horas_juego": 20,
+        "asistencia_pct": 55,
+        "aprueba": 0
+    },
+    {
+        "horas_estudio": 4,
+        "horas_juego": 15,
+        "asistencia_pct": 60,
+        "aprueba": 0
+    },
+    {
+        "horas_estudio": 6,
+        "horas_juego": 10,
+        "asistencia_pct": 65,
+        "aprueba": 0
+    },
+    {
+        "horas_estudio": 7,
+        "horas_juego": 8,
+        "asistencia_pct": 70,
+        "aprueba": 0
+    },
+    {
+        "horas_estudio": 8,
+        "horas_juego": 6,
+        "asistencia_pct": 72,
+        "aprueba": 1
+    },
+    {
+        "horas_estudio": 10,
+        "horas_juego": 5,
+        "asistencia_pct": 80,
+        "aprueba": 1
+    },
+    {
+        "horas_estudio": 11,
+        "horas_juego": 4,
+        "asistencia_pct": 85,
+        "aprueba": 1
+    },
+    {
+        "horas_estudio": 12,
+        "horas_juego": 3,
+        "asistencia_pct": 88,
+        "aprueba": 1
+    },
+    {
+        "horas_estudio": 13,
+        "horas_juego": 2,
+        "asistencia_pct": 90,
+        "aprueba": 1
+    },
+    {
+        "horas_estudio": 5,
+        "horas_juego": 18,
+        "asistencia_pct": 58,
+        "aprueba": 0
+    },
+    {
+        "horas_estudio": 9,
+        "horas_juego": 7,
+        "asistencia_pct": 75,
+        "aprueba": 1
+    },
+    {
+        "horas_estudio": 3,
+        "horas_juego": 22,
+        "asistencia_pct": 50,
+        "aprueba": 0
+    },
+    {
+        "horas_estudio": 19.0,
+        "horas_juego": 7.0,
+        "asistencia_pct": 80.0,
+        "aprueba": 1
+    }
+]
